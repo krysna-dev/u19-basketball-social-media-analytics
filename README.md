@@ -11,7 +11,7 @@ Analyzed multi-platform social media performance for **Let's Go Basketball Acade
 
 ---
 
-## 🛠️ Tools & Spreadsheet Skills Used
+## Tools & Spreadsheet Skills Used
 - **Tools:** Google Sheets (compatible with Microsoft Excel)
 - **Formulas & Modeling:** `XLOOKUP`, `SUMIFS`, `COUNTIFS`, `IFERROR`, `IFS`, `IF`, `TEXT`, `HOUR`, MoM Growth `%`
 - **Dashboarding:** Multi-tab Data Modeling (`Lookup_Tables` → `Monthly_Summary` → `Dashboard`), Pivot Tables, Line/Bar Charts, Interactive Slicers
