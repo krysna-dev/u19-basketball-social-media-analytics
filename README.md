@@ -35,7 +35,7 @@ Analyzed multi-platform social media performance for **Let's Go Basketball Acade
 
 ---
 
-## ⚠️ Data Modeling & Caveats
+## Data Modeling & Caveats
 - **Granularity Separation:** Instagram and TikTok exports are **daily account-level** totals, while Facebook data is **post-level**. Raw tabs were kept separate and rolled up into a unified `Monthly_Summary` tab (`SUMIFS` / `COUNTIFS`) to avoid mixing "posts" with "days."
 - **Metric Definitions:** Combined views and summed reach represent arithmetic totals across platforms/days rather than deduplicated unique users. Engagement Rate uses *Reach* as the denominator on Facebook and *Video Views* on TikTok.
 - **Partial Month Caveat:** October (`2026-10`) covers only 7 days (`Oct 1–7`), explaining the negative MoM `%` drop compared to full 30-day September.
