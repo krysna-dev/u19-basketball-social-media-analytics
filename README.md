@@ -18,7 +18,7 @@ Analyzed multi-platform social media performance for **Let's Go Basketball Acade
 
 ---
 
-## 📊 Headline Metrics (Verified)
+## Headline Metrics (Verified)
 - **1,044,689** Combined Reported Views (`779,189` Instagram | `153,686` Facebook | `111,814` TikTok)
 - **296,796** Combined Summed Reach (`197,423` Instagram | `99,373` Facebook)
 - **5,848** Total Engagements (`3,560` TikTok | `2,288` Facebook)
@@ -26,7 +26,7 @@ Analyzed multi-platform social media performance for **Let's Go Basketball Acade
 
 ---
 
-## 💡 Key Insights & Recommendations
+## Key Insights & Recommendations
 1. **Platform Growth & Peak Timing:** Instagram generated **74.6%** of total views and peaked during **August Mid-Season** (`335,830` views), matching TikTok's August peak (`56,706` views). Facebook continued growing to a **September Playoffs** peak (`90,625` views).
 2. **Post-Type Performance (Facebook):** Photos accounted for **75.3%** of all posts (`192/255`) and drove the highest total volume (`113,918` views), but **Videos (`639` avg views/post)** and the test **Reel (`1,318` views)** outperformed Photos (**`593` avg views/post**) on a per-post basis.  
    → *Recommendation:* Reallocate posting effort from static Photos toward short-form **Reels and Videos**.
