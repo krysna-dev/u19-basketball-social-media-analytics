@@ -1,10 +1,10 @@
-## 🏀 U-19 Girls Basketball League 2083 — Social Media & Campaign Engagement Tracker
+## U-19 Girls Basketball League 2083 — Social Media & Campaign Engagement Tracker
 
 🔗 **[View Live Interactive Dashboard in Google Sheets](https://docs.google.com/spreadsheets/d/1f9qqUp-j7jl7vvMUkxxpXiA_IRO9Uy-lgoGt30Y2rPg/edit?usp=sharing)**
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 Analyzed multi-platform social media performance for **Let's Go Basketball Academy's U-19 Girls Basketball League 2083** (`Jun 17 – Oct 7, 2026`) across **Instagram**, **Facebook**, and **TikTok** (`478` total records: `255` Facebook posts, `113` Instagram daily records, `110` TikTok daily records).
 
 **Goal:** Measure reach, engagement rate, Month-over-Month (MoM) growth, and post-type/schedule performance to recommend a higher-performing content strategy.
